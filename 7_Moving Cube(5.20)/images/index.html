@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cube Banner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="cube">
+            <img src="images/Chick1.jpeg" alt="병아리">
+            <img src="images/Chick2.jpeg" alt="병아리">
+            <img src="images/Chick3.jpeg" alt="병아리">
+            <img src="images/Chick4.jpeg" alt="병아리">  
+        </div>
+    </div>
+    <script>
+        let deg = 0;
+        setInterval(() => {
+            deg = deg - 90;
+            document.querySelector(".cube").style.transform = `rotateX(${deg}deg)`;
+        }, 1000);
+    </script>
+</body>
+</html>
